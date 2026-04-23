@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PulseDesk | Focus Planner for Deep Work</title>
+    <meta
+      name="description"
+      content="PulseDesk is an AI focus planner that helps students and remote teams plan deep work, reduce distraction, and ship meaningful progress every day."
+    />
+    <meta
+      property="og:title"
+      content="PulseDesk | Focus Planner for Deep Work"
+    />
+    <meta
+      property="og:description"
+      content="Plan focused sessions, track progress, and protect deep work with PulseDesk."
+    />
+    <meta
+      property="og:image"
+      content="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1400&q=80"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://example.com/pulsedesk" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container nav-row">
+        <a class="brand" href="#" aria-label="PulseDesk home">PulseDesk</a>
+        <nav aria-label="Main navigation" class="main-nav">
+          <a href="#features">Features</a>
+          <a href="#how-it-works">How it works</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+        <a class="button button-small" href="#pricing">Start free</a>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <p class="eyebrow">Built for students and remote teams</p>
+            <h1>Protect your attention. Plan your best work.</h1>
+            <p class="hero-copy">
+              PulseDesk turns your weekly goals into focused sessions with smart
+              task timing, distraction blockers, and progress dashboards your
+              team can trust.
+            </p>
+            <div class="hero-actions">
+              <a class="button" href="#pricing">Try PulseDesk</a>
+              <a class="button button-secondary" href="#how-it-works"
+                >See workflow</a
+              >
+            </div>
+          </div>
+          <figure class="hero-visual">
+            <img
+              src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=1400&q=80"
+              alt="Laptop dashboard showing a weekly focus planner and progress charts"
+            />
+          </figure>
+        </div>
+      </section>
+
+      <section class="social-proof" aria-label="Trusted by modern teams">
+        <div class="container social-grid">
+          <p>Trusted by teams at:</p>
+          <ul>
+            <li>Northgrid Studio</li>
+            <li>Summit Labs</li>
+            <li>Blue Orbit</li>
+            <li>Riverlane Edu</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="features" class="section">
+        <div class="container">
+          <h2>Features that keep momentum steady</h2>
+          <div id="features-grid" class="card-grid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section id="how-it-works" class="section section-alt">
+        <div class="container">
+          <h2>How PulseDesk works</h2>
+          <ol class="steps">
+            <li>
+              <h3>Capture your weekly outcomes</h3>
+              <p>
+                Define goals first, then let PulseDesk break them into practical
+                focus blocks.
+              </p>
+            </li>
+            <li>
+              <h3>Run timed focus sessions</h3>
+              <p>
+                Auto-start deep work timers, block distracting sites, and track
+                interruption patterns.
+              </p>
+            </li>
+            <li>
+              <h3>Review and improve</h3>
+              <p>
+                Get a weekly score with recommendations so each sprint is
+                stronger than the last.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="pricing" class="section">
+        <div class="container">
+          <h2>Pricing for every stage</h2>
+          <div
+            class="billing-toggle"
+            role="tablist"
+            aria-label="Billing period"
+          >
+            <button
+              class="toggle is-active"
+              data-billing="monthly"
+              role="tab"
+              aria-selected="true"
+            >
+              Monthly
+            </button>
+            <button
+              class="toggle"
+              data-billing="yearly"
+              role="tab"
+              aria-selected="false"
+            >
+              Yearly
+            </button>
+          </div>
+          <div id="pricing-grid" class="price-grid"></div>
+        </div>
+      </section>
+
+      <section id="testimonials" class="section section-alt">
+        <div class="container">
+          <h2>What customers say</h2>
+          <div id="testimonials-grid" class="testimonial-grid"></div>
+        </div>
+      </section>
+
+      <section id="faq" class="section">
+        <div class="container">
+          <h2>Frequently asked questions</h2>
+          <div id="faq-list" class="faq-list"></div>
+        </div>
+      </section>
+
+      <section class="section final-cta">
+        <div class="container">
+          <h2>Ready to reclaim deep work time?</h2>
+          <p>
+            Start free, invite your team, and build a better weekly rhythm in
+            under ten minutes.
+          </p>
+          <a class="button" href="#">Create account</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <p>PulseDesk</p>
+        <nav aria-label="Footer links">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Contact</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>
